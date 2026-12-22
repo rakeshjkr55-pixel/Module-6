@@ -22,8 +22,33 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 
 ---
 
-## 💻 Program
+## 💻 PROGRAM
 
-## Output
+```python
+class Rectangle:
+    def __init__(self):
+        self.__length = 10
+        self.__breadth = 5
+        print("Length:", self.__length)
+        print("Breadth:", self.__breadth)
 
-## Result
+
+# Create an object to trigger the constructor
+rect = Rectangle()
+```
+
+---
+
+## 📤 OUTPUT
+
+```
+Length: 10
+Breadth: 5
+```
+
+---
+
+## ✅ RESULT
+
+The class `Rectangle` was created with the private variables `__length` and `__breadth`. They were initialized in the constructor and printed from inside the class, so access worked correctly. This demonstrates **encapsulation** in Python.
+
